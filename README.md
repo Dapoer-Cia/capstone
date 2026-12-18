@@ -1,577 +1,337 @@
-# DOKUMENTASI PROYEK CAPSTONE
+# Dokumentasi Proyek Capstone
 
-<div align="center">
+Repositori ini digunakan untuk mengelola dokumentasi, hasil pengerjaan, kode sumber, dan bukti kegiatan dari tiga **Learning Path (LP)**, yaitu **Fullstack Developer**, **AI Engineer**, dan **Data Scientist**. Setiap LP memiliki direktori tersendiri agar hasil pekerjaan, dokumentasi, dan bukti pendukung mudah ditemukan serta diperiksa.
 
-# CAPSTONE PROJECT
-
-### Pengembangan Teknologi, Kecerdasan Buatan, dan Sains Data
-
-**Fullstack Developer · AI Engineer · Data Scientist**
-
-Repositori terpusat untuk menyimpan, mengelola, mengembangkan, dan mendokumentasikan seluruh kegiatan serta hasil pengerjaan proyek capstone.
-
-</div>
+Dokumentasi ini menjadi panduan utama untuk mengetahui ruang lingkup setiap LP, struktur repositori, serta lokasi penyimpanan bukti kegiatan. Bukti harus disimpan pada folder LP yang sesuai, bukan dikumpulkan secara acak di direktori utama.
 
 ---
 
-## DAFTAR ISI
+## Daftar Isi
 
-1. [Tentang Repositori](#1-tentang-repositori)
-2. [Latar Belakang](#2-latar-belakang)
-3. [Tujuan Pengembangan](#3-tujuan-pengembangan)
-4. [Ruang Lingkup Bidang](#4-ruang-lingkup-bidang)
-5. [Struktur Repositori](#5-struktur-repositori)
-6. [Bidang Pengembangan](#6-bidang-pengembangan)
-7. [Tahapan Pengerjaan Proyek](#7-tahapan-pengerjaan-proyek)
-8. [Metode Pengembangan](#8-metode-pengembangan)
-9. [Standar Penulisan Kode](#9-standar-penulisan-kode)
-10. [Standar Dokumentasi](#10-standar-dokumentasi)
-11. [Pengujian dan Evaluasi](#11-pengujian-dan-evaluasi)
-12. [Pengelolaan Repositori](#12-pengelolaan-repositori)
-13. [Keamanan dan Pengelolaan Data](#13-keamanan-dan-pengelolaan-data)
-14. [Hasil dan Luaran Proyek](#14-hasil-dan-luaran-proyek)
-15. [Pengembangan Selanjutnya](#15-pengembangan-selanjutnya)
-16. [Penutup](#16-penutup)
+1. [Gambaran Umum](#1-gambaran-umum)
+2. [Tujuan Repositori](#2-tujuan-repositori)
+3. [Struktur Direktori](#3-struktur-direktori)
+4. [Pemetaan LP dan Lokasi Bukti](#4-pemetaan-lp-dan-lokasi-bukti)
+5. [Ruang Lingkup Setiap LP](#5-ruang-lingkup-setiap-lp)
+6. [Standar Penyimpanan Bukti](#6-standar-penyimpanan-bukti)
+7. [Penamaan Berkas Bukti](#7-penamaan-berkas-bukti)
+8. [Dokumentasi Setiap LP](#8-dokumentasi-setiap-lp)
+9. [Alur Pengerjaan dan Pelaporan](#9-alur-pengerjaan-dan-pelaporan)
+10. [Pengelolaan Git dan GitHub](#10-pengelolaan-git-dan-github)
+11. [Keamanan dan Kerahasiaan](#11-keamanan-dan-kerahasiaan)
+12. [Daftar Periksa Sebelum Pengumpulan](#12-daftar-periksa-sebelum-pengumpulan)
+13. [Penutup](#13-penutup)
 
----
+## 1. Gambaran Umum
 
-## 1. Tentang Repositori
+Capstone ini mencakup tiga jalur pembelajaran yang memiliki fokus teknis berbeda, tetapi sama-sama menekankan penerapan pengetahuan untuk menyelesaikan permasalahan melalui teknologi.
 
-Repositori ini merupakan pusat penyimpanan dan dokumentasi proyek capstone yang mencakup tiga bidang utama dalam pengembangan teknologi informasi, yaitu:
+- **Fullstack Developer:** pengembangan aplikasi dari sisi antarmuka, layanan sisi peladen, basis data, integrasi, hingga penerapan aplikasi.
+- **AI Engineer:** pengembangan dan integrasi solusi berbasis kecerdasan buatan, termasuk pemrosesan masukan, pemanfaatan model, serta evaluasi keluaran.
+- **Data Scientist:** pengumpulan, pembersihan, eksplorasi, analisis, visualisasi, dan pemodelan data.
 
-1. **Fullstack Development**, berfokus pada pembangunan aplikasi secara menyeluruh, mulai dari antarmuka pengguna, pengelolaan sisi peladen, pengolahan data, hingga penerapan aplikasi.
-2. **AI Engineering**, berfokus pada pengembangan dan penerapan kecerdasan buatan untuk membangun sistem yang mampu membantu menyelesaikan permasalahan melalui pemrosesan dan pemanfaatan model kecerdasan buatan.
-3. **Data Science**, berfokus pada pengolahan, eksplorasi, analisis, interpretasi, serta pemodelan data untuk menghasilkan informasi dan wawasan yang dapat digunakan dalam pengambilan keputusan.
+Repositori ini berfungsi sebagai tempat terpusat untuk menyimpan hasil pengerjaan dan menunjukkan bukti aktivitas pada masing-masing jalur pembelajaran.
 
-Ketiga bidang tersebut memiliki ruang lingkup pekerjaan yang berbeda, tetapi saling berkaitan dalam proses pembangunan solusi berbasis teknologi.
+## 2. Tujuan Repositori
 
-Repositori ini dirancang sebagai tempat untuk mengorganisasi berbagai aktivitas pengembangan, menyimpan kode program, mengelola dokumentasi teknis, mencatat hasil eksperimen, serta memelihara perkembangan setiap proyek.
+Repositori ini disusun untuk:
 
-Setiap bidang memiliki direktori tersendiri sehingga pekerjaan dapat dikelola secara lebih terstruktur dan tidak bercampur dengan pekerjaan dari bidang lainnya.
+1. Mengelompokkan pekerjaan berdasarkan Learning Path.
+2. Menyediakan dokumentasi yang menjelaskan tujuan, ruang lingkup, dan hasil setiap LP.
+3. Menetapkan lokasi penyimpanan bukti agar mudah ditemukan oleh pembimbing atau penilai.
+4. Menyimpan kode sumber, berkas pendukung, catatan pengujian, dan dokumentasi teknis.
+5. Mempermudah pemeriksaan perkembangan serta penelusuran riwayat perubahan.
+6. Menjaga agar bukti yang disertakan relevan dengan aktivitas dan hasil pengerjaan yang dilaporkan.
 
-## 2. Latar Belakang
+## 3. Struktur Direktori
 
-Perkembangan teknologi informasi mendorong kebutuhan terhadap sumber daya manusia yang tidak hanya mampu memahami konsep teknologi, tetapi juga dapat menerapkannya untuk menyelesaikan permasalahan nyata.
-
-Pengembangan aplikasi modern membutuhkan pemahaman mengenai berbagai komponen teknologi, mulai dari antarmuka pengguna, layanan sisi peladen, basis data, pengelolaan sistem, hingga penerapan kecerdasan buatan dan analisis data.
-
-Oleh karena itu, penguasaan satu bidang saja sering kali belum cukup untuk menghasilkan solusi teknologi yang menyeluruh.
-
-Melalui proyek capstone ini, kegiatan pengembangan dibagi menjadi tiga bidang yang memiliki fokus dan tanggung jawab masing-masing.
-
-Pembagian tersebut bertujuan untuk membangun pemahaman yang lebih mendalam terhadap setiap bidang, sekaligus memberikan kesempatan untuk mengintegrasikan berbagai kemampuan teknis ke dalam suatu ekosistem pengembangan teknologi.
-
-Selain menghasilkan program atau aplikasi, kegiatan ini juga menekankan pentingnya proses pengerjaan yang sistematis, dokumentasi yang jelas, pengujian yang terukur, pengelolaan kode sumber, serta evaluasi terhadap hasil implementasi.
-
-Dengan demikian, hasil pengerjaan tidak hanya dinilai berdasarkan produk akhir, tetapi juga berdasarkan proses pengembangan, ketepatan implementasi, kualitas kode, dan kemampuan dalam mempertanggungjawabkan setiap keputusan teknis.
-
-## 3. Tujuan Pengembangan
-
-### 3.1 Tujuan Umum
-
-Membangun kumpulan proyek teknologi yang mencerminkan penerapan kemampuan teknis dalam bidang pengembangan aplikasi, kecerdasan buatan, dan sains data melalui proses pengerjaan yang terstruktur dan terdokumentasi.
-
-### 3.2 Tujuan Khusus
-
-Tujuan khusus dari kegiatan ini meliputi:
-
-- Mengembangkan kemampuan dalam merancang dan membangun aplikasi dari sisi antarmuka hingga layanan sisi peladen.
-- Memahami proses perancangan, pengembangan, dan pengelolaan basis data.
-- Mengimplementasikan konsep kecerdasan buatan untuk mendukung penyelesaian permasalahan.
-- Mengembangkan kemampuan dalam mengolah dan menganalisis data.
-- Menerapkan pendekatan pemecahan masalah berdasarkan kebutuhan dan informasi yang tersedia.
-- Meningkatkan kemampuan dalam melakukan pengujian dan evaluasi sistem.
-- Menerapkan pengelolaan kode sumber menggunakan Git dan GitHub.
-- Membiasakan penerapan dokumentasi teknis pada setiap proyek.
-- Memahami proses penerapan aplikasi pada lingkungan produksi.
-- Menghasilkan proyek yang dapat dikembangkan dan dipelihara secara berkelanjutan.
-
-## 4. Ruang Lingkup Bidang
-
-Repositori ini dibagi menjadi tiga ruang lingkup utama.
-
-| Bidang | Fokus Utama | Ruang Lingkup |
-|---|---|---|
-| Fullstack Developer | Pengembangan aplikasi | Antarmuka, layanan peladen, basis data, integrasi, dan penerapan aplikasi |
-| AI Engineer | Kecerdasan buatan | Pemrosesan masukan, integrasi model, pengembangan sistem cerdas, dan evaluasi |
-| Data Scientist | Pengolahan data | Pengumpulan, pembersihan, eksplorasi, analisis, visualisasi, dan pemodelan data |
-
-Setiap bidang memiliki tanggung jawab pengembangan masing-masing. Implementasi teknis, teknologi yang digunakan, dan hasil pengerjaan akan dijelaskan lebih lanjut dalam dokumentasi pada direktori terkait.
-
-## 5. Struktur Repositori
-
-Struktur direktori utama saat ini disusun sebagai berikut:
+Struktur repositori yang digunakan:
 
 ```text
 capstone/
-│
-├── ai engginer/
-│   └── README.md
-│
-├── data scientis/
-│   └── README.md
+├── README.md
 │
 ├── fullstack developer/
-│   └── README.md
+│   ├── README.md
+│   └── bukti/
+│       ├── README.md
+│       ├── checkpoint-1/
+│       ├── checkpoint-2/
+│       └── checkpoint-3-final/
 │
-└── README.md
+├── ai engginer/
+│   ├── README.md
+│   └── bukti/
+│       ├── README.md
+│       ├── checkpoint-1/
+│       ├── checkpoint-2/
+│       └── checkpoint-3-final/
+│
+└── data scientis/
+    ├── README.md
+    └── bukti/
+        ├── README.md
+        ├── checkpoint-1/
+        ├── checkpoint-2/
+        └── checkpoint-3-final/
 ```
 
-### Penjelasan Direktori
+**Keterangan:**
 
-**1. `ai engginer/`**
+- `README.md` di direktori utama berisi panduan keseluruhan repositori.
+- `README.md` di dalam folder LP menjelaskan kegiatan, ruang lingkup, teknologi atau metode yang benar-benar digunakan, serta tautan ke bukti LP tersebut.
+- `bukti/` merupakan lokasi utama untuk menyimpan berkas pendukung kegiatan LP.
+- `checkpoint-1/`, `checkpoint-2/`, dan `checkpoint-3-final/` merupakan pengelompokan bukti berdasarkan periode atau checkpoint. Nama folder dapat disesuaikan dengan pembagian checkpoint resmi yang digunakan.
 
-Digunakan untuk menyimpan seluruh pekerjaan yang berkaitan dengan pengembangan kecerdasan buatan, eksperimen, implementasi model, serta dokumentasi teknis pada bidang AI Engineering.
+Nama direktori yang tercantum di atas mengikuti nama folder yang sudah ada pada repositori saat dokumentasi ini disusun. Karena itu, penulisan tautan dan lokasi berkas harus mengikuti nama folder tersebut sampai ada perubahan struktur yang disepakati.
 
-**2. `data scientis/`**
+## 4. Pemetaan LP dan Lokasi Bukti
 
-Digunakan untuk menyimpan pekerjaan yang berkaitan dengan pengolahan data, analisis, eksplorasi data, visualisasi, eksperimen, dan pemodelan.
+Bagian ini merupakan indeks lokasi bukti untuk setiap Learning Path.
 
-**3. `fullstack developer/`**
+| Learning Path | Dokumentasi LP | Lokasi utama bukti |
+|---|---|---|
+| Fullstack Developer | [`fullstack developer/README.md`](fullstack%20developer/README.md) | [`fullstack developer/bukti/`](fullstack%20developer/bukti/) |
+| AI Engineer | [`ai engginer/README.md`](ai%20engginer/README.md) | [`ai engginer/bukti/`](ai%20engginer/bukti/) |
+| Data Scientist | [`data scientis/README.md`](data%20scientis/README.md) | [`data scientis/bukti/`](data%20scientis/bukti/) |
 
-Digunakan untuk menyimpan pekerjaan yang berkaitan dengan pengembangan aplikasi secara menyeluruh, meliputi antarmuka pengguna, layanan sisi peladen, basis data, integrasi sistem, dan penerapan aplikasi.
+### 4.1 Fullstack Developer
 
-**4. `README.md`**
+**Lokasi bukti:** `fullstack developer/bukti/`
 
-Merupakan dokumentasi utama repositori yang menjelaskan tujuan, ruang lingkup, struktur, standar pengembangan, serta pedoman pengelolaan keseluruhan proyek.
+Bukti yang dapat disimpan sesuai aktivitas yang benar-benar dilakukan:
 
-Setiap direktori bidang dapat dikembangkan dengan struktur tambahan sesuai kebutuhan proyek masing-masing.
+- Tangkapan layar rancangan antarmuka dan hasil implementasi aplikasi.
+- Tangkapan layar fitur utama yang sudah berjalan.
+- Bukti pengujian API atau integrasi layanan.
+- Diagram arsitektur, alur sistem, atau rancangan basis data.
+- Bukti pengujian aplikasi dan hasil perbaikannya.
+- Bukti penerapan aplikasi, seperti halaman aplikasi yang sudah aktif atau tampilan layanan penyedia hosting.
+- Dokumentasi konfigurasi penerapan yang sudah disamarkan apabila memuat informasi sensitif.
+- Tautan repositori, aplikasi, atau dokumentasi pendukung.
 
-## 6. Bidang Pengembangan
+### 4.2 AI Engineer
 
-### 6.1 Fullstack Developer
+**Lokasi bukti:** `ai engginer/bukti/`
 
-Bidang Fullstack Developer berfokus pada pembangunan aplikasi secara menyeluruh, mulai dari perancangan tampilan hingga pengelolaan proses dan data di sisi peladen.
+Bukti yang dapat disimpan sesuai aktivitas yang benar-benar dilakukan:
 
-Pengembangan dilakukan dengan mempertimbangkan kebutuhan pengguna, struktur aplikasi, keamanan, performa, kemudahan pemeliharaan, serta konsistensi komunikasi antarbagian sistem.
+- Dokumentasi permasalahan dan tujuan solusi berbasis AI.
+- Diagram alur pemrosesan atau rancangan integrasi model.
+- Contoh masukan dan keluaran yang aman untuk dipublikasikan.
+- Tangkapan layar eksperimen dan implementasi.
+- Hasil pengujian, evaluasi, atau perbandingan keluaran.
+- Dokumentasi integrasi AI dengan aplikasi atau layanan lain.
+- Catatan kendala, perbaikan, dan hasil evaluasi.
+- Tautan kode sumber atau demonstrasi, jika tersedia.
 
-#### Ruang Lingkup Pekerjaan
+### 4.3 Data Scientist
 
-**A. Pengembangan Antarmuka Pengguna**
+**Lokasi bukti:** `data scientis/bukti/`
 
-Meliputi kegiatan:
+Bukti yang dapat disimpan sesuai aktivitas yang benar-benar dilakukan:
 
-- Merancang tampilan dan pengalaman pengguna.
-- Membangun komponen antarmuka.
-- Mengembangkan halaman dan navigasi aplikasi.
-- Mengelola data yang ditampilkan kepada pengguna.
-- Menghubungkan antarmuka dengan layanan peladen.
-- Memastikan tampilan dapat digunakan pada berbagai ukuran perangkat.
-- Menangani kondisi pemuatan, keberhasilan, dan kegagalan proses.
+- Keterangan sumber dan karakteristik data.
+- Dokumentasi proses pengumpulan dan pembersihan data.
+- Notebook atau kode pengolahan data.
+- Hasil eksplorasi, statistik, dan visualisasi.
+- Dokumentasi pemilihan metode analisis atau pemodelan.
+- Hasil pengujian serta evaluasi model, jika ada.
+- Ringkasan temuan dan interpretasi hasil.
+- Tautan laporan atau hasil pekerjaan pendukung.
 
-**B. Pengembangan Layanan Sisi Peladen**
+## 5. Ruang Lingkup Setiap LP
 
-Meliputi kegiatan:
+### 5.1 Fullstack Developer
 
-- Merancang struktur layanan aplikasi.
-- Membangun antarmuka pemrograman aplikasi.
-- Mengembangkan proses bisnis pada sisi peladen.
-- Melakukan validasi masukan.
-- Menerapkan autentikasi dan otorisasi.
-- Mengelola proses komunikasi dengan basis data.
-- Menangani kesalahan dan pencatatan aktivitas sistem.
-- Mengatur komunikasi antarlayanan.
+Fokus pada pembangunan aplikasi secara menyeluruh. Ruang lingkupnya dapat meliputi:
 
-**C. Pengelolaan Basis Data**
+- Perancangan antarmuka dan pengalaman pengguna.
+- Pengembangan halaman, komponen, dan navigasi aplikasi.
+- Pengembangan layanan sisi peladen dan antarmuka pemrograman aplikasi.
+- Perancangan serta pengelolaan basis data.
+- Autentikasi, otorisasi, dan validasi data.
+- Integrasi antarkomponen dan layanan eksternal.
+- Pengujian fungsional dan integrasi.
+- Penerapan aplikasi pada lingkungan produksi serta pemeriksaan setelah penerapan.
 
-Meliputi kegiatan:
+### 5.2 AI Engineer
 
-- Merancang struktur basis data.
-- Menentukan hubungan antarentitas.
-- Mengelola tabel, kolom, dan batasan data.
-- Menyusun serta menjalankan migrasi basis data.
-- Mengembangkan kueri untuk kebutuhan aplikasi.
-- Mengoptimalkan pengambilan dan penyimpanan data.
-- Menjaga konsistensi transaksi.
+Fokus pada pembuatan atau penerapan sistem yang memanfaatkan kecerdasan buatan. Ruang lingkupnya dapat meliputi:
 
-**D. Integrasi Sistem**
+- Identifikasi permasalahan yang sesuai untuk diselesaikan dengan AI.
+- Penentuan pendekatan dan model yang digunakan.
+- Penyiapan serta validasi masukan.
+- Integrasi model atau layanan AI.
+- Pengembangan alur pemrosesan dan penanganan keluaran.
+- Pengujian kualitas, ketepatan, dan konsistensi keluaran.
+- Evaluasi keterbatasan, risiko, dan kebutuhan penyempurnaan.
 
-Meliputi kegiatan:
+### 5.3 Data Scientist
 
-- Menghubungkan antarmuka dengan layanan peladen.
-- Mengintegrasikan layanan eksternal.
-- Mengelola pertukaran data.
-- Menangani autentikasi antarlayanan.
-- Memastikan format komunikasi sesuai dengan kebutuhan.
-- Menangani kegagalan komunikasi dan pengulangan permintaan.
+Fokus pada pengubahan data menjadi informasi yang dapat dipahami dan digunakan. Ruang lingkupnya dapat meliputi:
 
-**E. Penerapan Aplikasi**
+- Identifikasi kebutuhan analisis dan sumber data.
+- Pengumpulan serta pemeriksaan kualitas data.
+- Pembersihan dan transformasi data.
+- Eksplorasi data dan analisis statistik.
+- Visualisasi serta interpretasi hasil.
+- Pemilihan dan penerapan metode pemodelan jika diperlukan.
+- Evaluasi hasil dan penyusunan kesimpulan berdasarkan data.
 
-Meliputi kegiatan:
+## 6. Standar Penyimpanan Bukti
 
-- Menyiapkan lingkungan pengembangan dan produksi.
-- Mengelola konfigurasi aplikasi.
-- Mengatur variabel lingkungan.
-- Melakukan proses pembangunan aplikasi.
-- Menerapkan aplikasi pada layanan penyedia infrastruktur.
-- Memeriksa ketersediaan layanan.
-- Melakukan pengujian setelah penerapan.
-- Memantau kesalahan aplikasi pada lingkungan produksi.
-
-#### Hasil yang Diharapkan
-
-Hasil pengerjaan pada bidang ini berupa aplikasi yang dapat dijalankan sesuai kebutuhan, memiliki struktur sistem yang jelas, terhubung dengan basis data, serta dilengkapi dokumentasi dan proses pengujian.
-
-### 6.2 AI Engineer
-
-Bidang AI Engineer berfokus pada pengembangan dan penerapan teknologi kecerdasan buatan sebagai bagian dari penyelesaian permasalahan berbasis teknologi.
-
-Kegiatan pengembangan tidak hanya mencakup penggunaan model kecerdasan buatan, tetapi juga proses memahami kebutuhan sistem, menyiapkan data masukan, mengintegrasikan model, mengatur alur pemrosesan, serta mengevaluasi hasil yang diberikan.
-
-#### Ruang Lingkup Pekerjaan
-
-**A. Pemahaman Permasalahan**
-
-- Mengidentifikasi kebutuhan yang dapat diselesaikan menggunakan kecerdasan buatan.
-- Menentukan tujuan dan batasan sistem.
-- Menganalisis karakteristik masukan dan keluaran.
-- Menentukan pendekatan penyelesaian yang sesuai.
-
-**B. Pengolahan Masukan**
-
-- Menyiapkan data yang dibutuhkan.
-- Melakukan pemeriksaan struktur dan kualitas masukan.
-- Mengatur format data.
-- Melakukan validasi sebelum pemrosesan.
-- Menangani masukan yang tidak lengkap atau tidak sesuai.
-
-**C. Pengembangan Sistem Berbasis AI**
-
-- Mengintegrasikan model kecerdasan buatan.
-- Mengembangkan alur pemrosesan masukan.
-- Mengatur instruksi dan keluaran model.
-- Menghubungkan sistem AI dengan aplikasi lain.
-- Mengelola respons dan kesalahan proses.
-
-**D. Evaluasi Hasil**
-
-- Memeriksa kesesuaian hasil dengan kebutuhan.
-- Mengidentifikasi kesalahan keluaran.
-- Membandingkan hasil berdasarkan skenario pengujian.
-- Mengevaluasi ketepatan dan konsistensi respons.
-- Melakukan penyempurnaan terhadap alur pemrosesan.
-
-#### Hasil yang Diharapkan
-
-Hasil pengerjaan pada bidang ini berupa sistem atau komponen berbasis kecerdasan buatan yang dapat menjalankan fungsi sesuai kebutuhan, memiliki alur pemrosesan yang jelas, serta dapat diintegrasikan dengan sistem lainnya apabila diperlukan.
-
-### 6.3 Data Scientist
-
-Bidang Data Scientist berfokus pada proses memperoleh informasi dan wawasan dari data melalui pendekatan pengolahan, eksplorasi, analisis, visualisasi, dan pemodelan.
-
-Data diperlakukan sebagai sumber informasi yang perlu diperiksa kualitas dan karakteristiknya sebelum digunakan untuk menghasilkan kesimpulan.
-
-#### Ruang Lingkup Pekerjaan
-
-**A. Pengumpulan Data**
-
-- Mengidentifikasi sumber data.
-- Mengumpulkan data sesuai kebutuhan analisis.
-- Memeriksa struktur dan format data.
-- Memahami atribut dan karakteristik setiap variabel.
-
-**B. Pembersihan Data**
-
-- Menangani nilai kosong.
-- Mengidentifikasi data duplikat.
-- Memeriksa ketidaksesuaian format.
-- Menangani data yang tidak konsisten.
-- Menentukan metode pembersihan sesuai karakteristik data.
-
-**C. Eksplorasi Data**
-
-- Memahami distribusi data.
-- Menganalisis hubungan antarvariabel.
-- Mengidentifikasi pola dan kecenderungan.
-- Memeriksa nilai ekstrem.
-- Menyusun ringkasan statistik.
-
-**D. Analisis dan Visualisasi**
-
-- Melakukan analisis berdasarkan pertanyaan yang telah ditentukan.
-- Menyusun grafik dan visualisasi.
-- Membandingkan karakteristik data.
-- Menginterpretasikan hasil analisis.
-- Menyampaikan temuan berdasarkan bukti yang tersedia.
-
-**E. Pemodelan Data**
-
-- Menentukan pendekatan pemodelan.
-- Menyiapkan data untuk proses pemodelan.
-- Melakukan pembagian data pelatihan dan pengujian apabila diperlukan.
-- Mengembangkan model sesuai tujuan.
-- Mengevaluasi hasil pemodelan.
-- Membandingkan hasil berdasarkan metrik yang relevan.
-
-#### Hasil yang Diharapkan
-
-Hasil pengerjaan pada bidang ini berupa analisis, visualisasi, laporan, maupun model yang dapat menjelaskan karakteristik data serta mendukung pengambilan keputusan berdasarkan hasil pengolahan yang dapat dipertanggungjawabkan.
-
-## 7. Tahapan Pengerjaan Proyek
-
-Setiap proyek dikembangkan melalui tahapan yang terstruktur agar proses pengerjaan dapat dipantau dan dievaluasi.
-
-### Tahap 1 — Identifikasi Kebutuhan
-
-Pada tahap ini dilakukan:
-
-- Identifikasi permasalahan.
-- Penentuan tujuan proyek.
-- Analisis kebutuhan.
-- Penentuan batasan pengerjaan.
-- Identifikasi pengguna atau pihak yang berkepentingan.
-- Penentuan hasil akhir yang diharapkan.
-
-### Tahap 2 — Perencanaan
-
-Kegiatan yang dilakukan:
-
-- Menyusun rancangan pekerjaan.
-- Menentukan pembagian tugas.
-- Menetapkan teknologi yang sesuai.
-- Menyusun jadwal pengerjaan.
-- Menentukan metode pengembangan.
-- Mengidentifikasi risiko teknis.
-
-### Tahap 3 — Perancangan
-
-Pada tahap ini disiapkan rancangan teknis sesuai karakteristik proyek.
-
-Contohnya:
-
-- Perancangan antarmuka aplikasi.
-- Perancangan arsitektur sistem.
-- Perancangan struktur basis data.
-- Perancangan alur pemrosesan kecerdasan buatan.
-- Perancangan proses pengolahan dan analisis data.
-
-### Tahap 4 — Implementasi
-
-Tahap implementasi merupakan proses menerjemahkan rancangan menjadi hasil pengerjaan yang dapat dijalankan.
-
-Kegiatan meliputi penulisan kode, pengembangan komponen, pembangunan layanan, integrasi sistem, eksperimen, dan pengolahan data sesuai bidang masing-masing.
-
-### Tahap 5 — Pengujian
-
-Setiap implementasi perlu melalui pengujian untuk mengetahui apakah hasil pengerjaan telah memenuhi kebutuhan dan berfungsi sesuai tujuan.
-
-Kesalahan yang ditemukan dicatat dan diperbaiki sebelum pekerjaan dinyatakan selesai.
-
-### Tahap 6 — Evaluasi
-
-Evaluasi dilakukan terhadap:
-
-- Kesesuaian hasil dengan tujuan.
-- Kualitas implementasi.
-- Ketepatan fungsi.
-- Kinerja sistem.
-- Keamanan.
-- Kemudahan pemeliharaan.
-- Kelengkapan dokumentasi.
-
-### Tahap 7 — Dokumentasi dan Finalisasi
-
-Tahap akhir meliputi penyusunan dokumentasi, perapian kode, pemeriksaan hasil akhir, pengelolaan perubahan, serta persiapan penyerahan proyek.
-
-## 8. Metode Pengembangan
-
-Pengembangan proyek dilakukan secara bertahap dan terstruktur dengan memperhatikan kebutuhan serta karakteristik setiap bidang.
-
-Secara umum, pendekatan yang digunakan mencakup:
-
-### 8.1 Pengembangan Bertahap
-
-Pekerjaan dibagi menjadi beberapa bagian agar setiap komponen dapat dikembangkan, diuji, dan dievaluasi secara terpisah.
-
-### 8.2 Berorientasi pada Kebutuhan
-
-Setiap implementasi harus memiliki tujuan yang jelas dan didasarkan pada kebutuhan proyek, bukan sekadar penambahan teknologi atau fitur tanpa alasan yang tepat.
-
-### 8.3 Berbasis Pengujian
-
-Setiap perubahan perlu diperiksa untuk meminimalkan kesalahan dan memastikan fungsi yang sudah tersedia tetap berjalan.
-
-### 8.4 Dokumentasi Berkelanjutan
-
-Dokumentasi diperbarui seiring perubahan struktur, implementasi, dan keputusan teknis agar informasi proyek tetap akurat.
-
-## 9. Standar Penulisan Kode
-
-Untuk menjaga kualitas dan keterbacaan kode sumber, setiap pekerjaan diharapkan mengikuti prinsip berikut:
-
-- Menggunakan penamaan variabel, fungsi, dan komponen yang jelas.
-- Menjaga konsistensi struktur direktori.
-- Menghindari pengulangan kode yang tidak diperlukan.
-- Memisahkan tanggung jawab setiap komponen.
-- Menangani kesalahan secara tepat.
-- Melakukan validasi terhadap masukan.
-- Menulis komentar hanya ketika diperlukan untuk menjelaskan bagian yang tidak langsung jelas.
-- Menghindari penyimpanan informasi rahasia di dalam kode sumber.
-- Menjaga kode agar mudah diperiksa dan dikembangkan kembali.
-
-Setiap proyek dapat memiliki aturan teknis tambahan sesuai bahasa pemrograman, kerangka kerja, dan arsitektur yang digunakan.
-
-## 10. Standar Dokumentasi
-
-Dokumentasi merupakan bagian penting dari setiap proyek.
-
-Setiap proyek yang dikembangkan di dalam repositori ini diharapkan memiliki dokumentasi yang menjelaskan hal-hal berikut:
-
-1. Nama dan gambaran umum proyek.
-2. Latar belakang permasalahan.
-3. Tujuan pengembangan.
-4. Ruang lingkup fitur.
-5. Teknologi yang digunakan.
-6. Struktur direktori.
-7. Arsitektur atau alur kerja sistem.
-8. Persyaratan instalasi.
-9. Langkah konfigurasi.
-10. Cara menjalankan proyek.
-11. Cara melakukan pengujian.
-12. Hasil implementasi.
-13. Kendala yang ditemukan.
-14. Catatan pengembangan selanjutnya.
-
-Dokumentasi harus mengikuti kondisi implementasi sebenarnya dan tidak boleh mencantumkan fitur atau kemampuan yang belum tersedia.
-
-## 11. Pengujian dan Evaluasi
-
-Pengujian dilakukan untuk memastikan bahwa hasil pengembangan memenuhi kebutuhan yang telah ditetapkan.
-
-### 11.1 Pengujian Fungsional
-
-Memastikan setiap fungsi berjalan sebagaimana mestinya berdasarkan skenario yang telah disusun.
-
-### 11.2 Pengujian Integrasi
-
-Memastikan komponen yang berbeda dapat berkomunikasi dan bertukar data sesuai rancangan.
-
-### 11.3 Pengujian Validasi
-
-Memastikan sistem mampu menangani masukan yang tidak sesuai, data kosong, format yang salah, dan kondisi lainnya.
-
-### 11.4 Pengujian Keamanan
-
-Memeriksa pengelolaan autentikasi, otorisasi, validasi masukan, serta perlindungan terhadap informasi yang bersifat sensitif.
-
-### 11.5 Evaluasi Kinerja
-
-Memeriksa kemampuan sistem dalam menjalankan proses sesuai kebutuhan, termasuk waktu respons dan penggunaan sumber daya apabila relevan.
-
-### 11.6 Evaluasi Hasil Analisis dan Model
-
-Untuk pekerjaan Data Science dan AI Engineering, evaluasi juga mencakup ketepatan hasil, kualitas data, konsistensi keluaran, serta kesesuaian metode yang digunakan dengan tujuan pengerjaan.
-
-Hasil pengujian dan evaluasi sebaiknya dicatat agar setiap keputusan perbaikan memiliki dasar yang jelas.
-
-## 12. Pengelolaan Repositori
-
-Repositori dikelola menggunakan Git dan GitHub untuk membantu mencatat perubahan, menjaga riwayat pengerjaan, serta mempermudah pengelolaan kode sumber.
-
-### 12.1 Pengelolaan Perubahan
-
-Setiap perubahan sebaiknya:
-
-- Memiliki tujuan yang jelas.
-- Tidak mencampurkan pekerjaan yang tidak berkaitan tanpa alasan.
-- Diperiksa sebelum disimpan.
-- Memiliki keterangan perubahan yang informatif.
-- Dapat ditelusuri melalui riwayat perubahan.
-
-### 12.2 Standar Pesan Perubahan
-
-Gunakan pesan perubahan yang singkat, jelas, dan menggambarkan pekerjaan.
+Setiap bukti harus ditempatkan di folder LP yang sesuai dan, apabila memungkinkan, dikelompokkan berdasarkan checkpoint atau periode aktivitas.
 
 Contoh:
 
 ```text
-feat: menambahkan fitur autentikasi
-fix: memperbaiki validasi data
-docs: memperbarui dokumentasi proyek
-refactor: merapikan struktur kode
-test: menambahkan pengujian layanan
+fullstack developer/bukti/checkpoint-3-final/
+├── 01-ringkasan-aktivitas.png
+├── 02-frontend-production.png
+├── 03-backend-production.png
+├── 04-database-production.png
+├── 05-pengujian-api.png
+├── 06-pengujian-aplikasi.png
+└── tautan-pendukung.md
 ```
 
-### 12.3 Penggunaan Cabang
+Contoh di atas hanya pola penamaan dan pengelompokan. Masukkan hanya bukti yang benar-benar tersedia dan relevan; jangan membuat berkas seolah-olah suatu aktivitas telah dilakukan.
 
-Pemisahan cabang dapat digunakan untuk membedakan pekerjaan utama, pengembangan fitur, dan perbaikan kesalahan.
+### Jenis berkas yang dapat digunakan
 
-Setiap perubahan yang akan digabungkan ke cabang utama sebaiknya telah diperiksa dan diuji terlebih dahulu.
+- Gambar: `.png`, `.jpg`, atau `.webp`.
+- Dokumen: `.pdf` atau `.md`.
+- Rekaman demonstrasi: tautan video atau berkas video dengan ukuran wajar.
+- Hasil teknis: `.txt`, `.json`, atau format lain yang relevan dan aman dibagikan.
+- Kode dan notebook: disimpan bersama proyek atau pada lokasi yang dijelaskan dalam README LP.
 
-### 12.4 Pemeliharaan Riwayat
+### Ketentuan bukti
 
-Riwayat perubahan perlu dipertahankan dengan baik untuk memudahkan penelusuran implementasi, pemeriksaan kesalahan, serta pengembangan berikutnya.
+1. Bukti harus berkaitan langsung dengan aktivitas yang dilaporkan.
+2. Tangkapan layar harus terbaca dan memperlihatkan konteks yang diperlukan.
+3. Bukti pengujian sebaiknya memperlihatkan skenario serta hasilnya.
+4. Bukti penerapan harus menunjukkan lingkungan atau aplikasi yang benar-benar digunakan.
+5. Jika bukti berupa tautan eksternal, cantumkan tautan dan keterangan singkat pada `tautan-pendukung.md`.
+6. Hindari menyimpan tangkapan layar duplikat atau berkas yang tidak berhubungan dengan checkpoint.
+7. Pastikan bukti tidak menampilkan kredensial, token, kata sandi, data pribadi, atau informasi rahasia.
 
-## 13. Keamanan dan Pengelolaan Data
+## 7. Penamaan Berkas Bukti
 
-Keamanan merupakan aspek yang perlu diperhatikan dalam seluruh kegiatan pengembangan.
+Gunakan nama berkas yang konsisten, deskriptif, dan mudah dicari.
 
-Setiap proyek harus memperhatikan prinsip perlindungan data dan keamanan sistem sesuai ruang lingkup implementasinya.
+Pola yang disarankan:
 
-Hal-hal yang perlu diperhatikan:
+```text
+nomor-urutan_deskripsi-bukti.format
+```
 
-- Tidak menyimpan kata sandi, kunci API, token, atau informasi rahasia pada repositori publik.
-- Menggunakan berkas konfigurasi lingkungan untuk menyimpan informasi sensitif.
-- Menyediakan contoh konfigurasi tanpa memasukkan nilai rahasia.
-- Melakukan validasi terhadap data yang diterima sistem.
-- Menerapkan autentikasi dan otorisasi apabila dibutuhkan.
-- Membatasi akses sesuai kebutuhan pengguna.
-- Menjaga keamanan komunikasi antarlayanan.
-- Memastikan data yang digunakan memiliki sumber dan izin penggunaan yang sesuai.
-- Menghindari publikasi informasi pribadi tanpa izin.
-- Melakukan pemeriksaan terhadap berkas sebelum perubahan dikirim ke repositori.
+Contoh:
 
-Untuk pekerjaan Data Science dan AI Engineering, penggunaan data juga harus memperhatikan kualitas, privasi, sumber, serta batasan pemanfaatannya.
+```text
+01_rancangan-antarmuka.png
+02_implementasi-halaman-utama.png
+03_pengujian-endpoint-api.png
+04_konfigurasi-deployment.png
+05_hasil-pengujian-produksi.png
+```
 
-## 14. Hasil dan Luaran Proyek
+Hindari nama umum seperti `image1.png`, `screenshot-baru.png`, atau `final-fix-terbaru2.png` karena tidak menjelaskan isi bukti.
 
-Hasil akhir dari kegiatan capstone diharapkan mencakup beberapa bentuk luaran yang sesuai dengan bidang pengembangannya.
+## 8. Dokumentasi Setiap LP
 
-| Bidang | Bentuk Luaran |
-|---|---|
-| Fullstack Developer | Aplikasi, layanan peladen, basis data, dokumentasi teknis, dan hasil penerapan |
-| AI Engineer | Sistem berbasis kecerdasan buatan, komponen pemrosesan, integrasi model, dan hasil evaluasi |
-| Data Scientist | Kumpulan data yang telah diolah, analisis, visualisasi, laporan, dan hasil pemodelan |
+Setiap folder LP wajib memiliki `README.md` yang sekurang-kurangnya menjelaskan:
 
-Selain hasil teknis, setiap proyek diharapkan memiliki dokumentasi yang dapat menjelaskan proses pengerjaan dari tahap perencanaan hingga evaluasi.
+1. Nama Learning Path.
+2. Deskripsi dan tujuan pengerjaan.
+3. Ruang lingkup aktivitas.
+4. Teknologi, alat, atau metode yang benar-benar digunakan.
+5. Struktur folder proyek.
+6. Cara menjalankan atau memeriksa hasil pekerjaan, jika relevan.
+7. Hasil yang telah dicapai.
+8. Kendala dan catatan pengembangan.
+9. Lokasi bukti kegiatan.
+10. Tautan ke bukti atau hasil demonstrasi, jika tersedia.
 
-## 15. Pengembangan Selanjutnya
+Lokasi bukti harus ditulis secara eksplisit pada README masing-masing LP. Dengan demikian, peninjau tidak perlu menebak folder tempat bukti disimpan.
 
-Repositori ini dapat terus dikembangkan mengikuti perkembangan proyek dan kebutuhan pengerjaan.
+## 9. Alur Pengerjaan dan Pelaporan
 
-Beberapa arah pengembangan yang dapat dilakukan:
+Alur umum yang disarankan untuk setiap LP:
 
-- Melengkapi dokumentasi setiap bidang.
-- Menambahkan proyek baru sesuai ruang lingkup pengembangan.
-- Menyusun struktur direktori yang lebih terperinci.
-- Menambahkan dokumentasi arsitektur dan rancangan sistem.
-- Melengkapi catatan hasil pengujian.
-- Menambahkan hasil evaluasi implementasi.
-- Meningkatkan kualitas dan konsistensi kode sumber.
-- Menyediakan dokumentasi konfigurasi dan penerapan.
-- Mengintegrasikan komponen antarbidang apabila terdapat kebutuhan yang sesuai.
-- Melakukan pemeliharaan secara berkala.
+1. Memahami instruksi, target, dan kriteria checkpoint.
+2. Menentukan pekerjaan yang perlu diselesaikan.
+3. Melaksanakan aktivitas sesuai ruang lingkup LP.
+4. Menyimpan hasil kerja dan mencatat perubahan penting.
+5. Melakukan pengujian atau pemeriksaan sesuai jenis pekerjaan.
+6. Mengambil bukti yang relevan pada saat aktivitas dilakukan.
+7. Menyimpan bukti ke folder checkpoint yang sesuai.
+8. Memperbarui README LP dengan ringkasan aktivitas dan lokasi bukti.
+9. Memeriksa kembali kelengkapan dokumentasi sebelum pengumpulan.
 
-Pengembangan lanjutan dilakukan berdasarkan kebutuhan dan hasil evaluasi proyek, sehingga perubahan yang dilakukan tetap memiliki tujuan dan manfaat yang jelas.
+Deskripsi aktivitas pada formulir checkpoint harus konsisten dengan pekerjaan dan bukti di repositori. Jangan mencantumkan pekerjaan yang belum dilakukan atau hasil yang belum diverifikasi.
 
-## 16. Penutup
+## 10. Pengelolaan Git dan GitHub
 
-Proyek capstone ini merupakan wadah untuk menerapkan pengetahuan dan keterampilan teknis melalui kegiatan pengembangan yang terstruktur, terukur, dan terdokumentasi.
+Git dan GitHub digunakan untuk menyimpan kode sumber, mengelola riwayat perubahan, dan mendukung kolaborasi.
 
-Melalui tiga bidang utama, yaitu Fullstack Development, AI Engineering, dan Data Science, repositori ini berupaya mengorganisasi berbagai pekerjaan teknologi dalam satu tempat dengan pembagian ruang lingkup yang jelas.
+Praktik yang disarankan:
 
-Setiap proses pengerjaan menjadi bagian dari upaya meningkatkan kemampuan dalam memahami permasalahan, merancang solusi, membangun implementasi, menguji hasil, dan melakukan evaluasi secara sistematis.
+- Gunakan pesan perubahan yang jelas dan menggambarkan isi perubahan.
+- Pisahkan perubahan berdasarkan fitur, perbaikan, atau dokumentasi jika memungkinkan.
+- Periksa perubahan sebelum melakukan penyimpanan ke repositori.
+- Pastikan berkas bukti ditempatkan di folder yang benar.
+- Periksa kembali daftar berkas sebelum melakukan pengiriman perubahan.
+- Jangan memasukkan berkas sementara, hasil pembangunan yang tidak diperlukan, atau kredensial.
 
-Repositori ini tidak hanya berfungsi sebagai tempat penyimpanan kode, tetapi juga sebagai catatan perkembangan, dokumentasi keputusan teknis, serta bukti proses pembelajaran dan implementasi proyek.
+Contoh pesan perubahan:
 
-Seluruh dokumentasi akan terus diperbarui mengikuti perkembangan pengerjaan dan kondisi implementasi masing-masing proyek.
+```text
+feat: menambahkan fitur aplikasi
+fix: memperbaiki validasi masukan
+test: menambahkan pengujian fitur
+docs: memperbarui dokumentasi dan lokasi bukti
+```
+
+## 11. Keamanan dan Kerahasiaan
+
+Repositori dapat berisi kode dan bukti aktivitas. Oleh karena itu, setiap berkas harus diperiksa sebelum dipublikasikan.
+
+Jangan mengunggah:
+
+- Kata sandi dan kunci API.
+- Token akses atau token bot.
+- Berkas `.env` yang berisi nilai rahasia.
+- String koneksi basis data yang memuat kredensial.
+- Data pribadi atau data pelanggan yang tidak mendapat izin untuk dipublikasikan.
+- Tangkapan layar dasbor yang memperlihatkan informasi sensitif.
+
+Jika diperlukan untuk dokumentasi, gunakan contoh konfigurasi dengan nilai samaran dan sensor bagian sensitif pada tangkapan layar.
+
+## 12. Daftar Periksa Sebelum Pengumpulan
+
+Gunakan daftar berikut sebelum mengirimkan hasil checkpoint:
+
+- [ ] README utama sudah menjelaskan struktur repositori.
+- [ ] README pada LP yang dikerjakan sudah diperbarui.
+- [ ] Deskripsi aktivitas sesuai dengan pekerjaan sebenarnya.
+- [ ] Bukti sudah disimpan pada folder LP yang tepat.
+- [ ] Bukti sudah dikelompokkan berdasarkan checkpoint.
+- [ ] Nama berkas mudah dipahami.
+- [ ] Tautan bukti dapat dibuka.
+- [ ] Bukti dapat dibaca dan menunjukkan konteks yang cukup.
+- [ ] Tidak ada kredensial atau informasi rahasia yang ikut terunggah.
+- [ ] Kode atau hasil pekerjaan yang dirujuk dalam dokumentasi tersedia.
+- [ ] Perubahan repositori sudah diperiksa sebelum dikirim.
+
+## 13. Penutup
+
+Repositori ini menjadi pusat dokumentasi dan bukti pengerjaan untuk tiga Learning Path: Fullstack Developer, AI Engineer, dan Data Scientist. Pemisahan direktori, README pada setiap LP, serta folder bukti per checkpoint dibuat agar aktivitas dan hasil pekerjaan mudah ditelusuri serta diverifikasi.
+
+Setiap anggota atau pengembang diharapkan menjaga dokumentasi tetap sesuai dengan kondisi pekerjaan sebenarnya, menyimpan bukti pada lokasi yang telah ditentukan, dan memperbarui informasi ketika terdapat perubahan.
+
+Dengan pengelolaan yang konsisten, repositori ini dapat berfungsi sebagai dokumentasi proses, kumpulan hasil pengerjaan, serta rekam jejak pengembangan selama kegiatan capstone.
 
 ---
 
-<div align="center">
-
-**CAPSTONE PROJECT**
-
-*Belajar, membangun, menguji, mengevaluasi, dan mengembangkan solusi melalui teknologi.*
-
-</div>
+**Repositori:** [Dapoer-Cia/capstone](https://github.com/Dapoer-Cia/capstone)
